@@ -1,0 +1,25 @@
+{
+  "name": "pxzc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@jsquash/webp": "^1.5.0",
+    "@msgpack/msgpack": "^3.1.3",
+    "codeberg-ribbon": "git+https://codeberg.org/ribbons/fork-me-on.git",
+    "jszip": "^3.10.2",
+    "memfs": "^4.80.1",
+    "modern-tar": "^0.8.7",
+    "vite-plugin-node-polyfills": "^0.28.0",
+    "zstd-stream": "^1.2.1"
+  }
+}
